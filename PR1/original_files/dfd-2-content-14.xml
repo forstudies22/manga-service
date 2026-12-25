@@ -1,0 +1,259 @@
+<mxfile host="Electron" agent="Mozilla/5.0">
+  <diagram id="dfd-level-2" name="DFD Level 2">
+    <mxGraphModel dx="1896" dy="1667" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="p142" parent="1" style="swimlane;whiteSpace=wrap;html=1;rounded=1;arcSize=12;startSize=28;fillColor=#d9d9d9;strokeColor=#000000;fontSize=15;fontFamily=Arial;swimlaneFillColor=#ffffff;" value="14.2" vertex="1">
+          <mxGeometry height="120" width="200" x="600" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="p142_txt" parent="p142" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontFamily=Arial;" value="Изменить главу" vertex="1">
+          <mxGeometry height="92" width="200" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="p141" parent="1" style="swimlane;whiteSpace=wrap;html=1;rounded=1;arcSize=12;startSize=28;fillColor=#d9d9d9;strokeColor=#000000;fontSize=15;fontFamily=Arial;swimlaneFillColor=#ffffff;" value="14.1" vertex="1">
+          <mxGeometry height="120" width="200" x="600" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="p141_txt" parent="p141" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontFamily=Arial;" value="Удалить главы" vertex="1">
+          <mxGeometry height="92" width="200" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="p143" parent="1" style="swimlane;whiteSpace=wrap;html=1;rounded=1;arcSize=12;startSize=28;fillColor=#d9d9d9;strokeColor=#000000;fontSize=15;fontFamily=Arial;swimlaneFillColor=#ffffff;" value="14.3" vertex="1">
+          <mxGeometry height="130" width="200" x="600" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="p143_txt" parent="p143" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontFamily=Arial;" value="Добавить главу" vertex="1">
+          <mxGeometry height="102" width="200" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="km" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d9d9d9;strokeColor=#000000;fontSize=14;fontFamily=Arial;" value="Контент-менеджер" vertex="1">
+          <mxGeometry height="70" width="160" x="85" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="d8_left" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontFamily=Arial;" value="D8" vertex="1">
+          <mxGeometry height="80" width="55" x="125" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="ds8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontFamily=Arial;" value="Сканы" vertex="1">
+          <mxGeometry height="80" width="55" x="180" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="d7_left" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontFamily=Arial;" value="D7" vertex="1">
+          <mxGeometry height="85" width="55" x="640" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="ds7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=14;fontFamily=Arial;" value="Метаданные тайтлов" vertex="1">
+          <mxGeometry height="85" width="295" x="695" y="860" as="geometry" />
+        </mxCell>
+        <mxCell id="e_141_d8" edge="1" parent="1" source="p141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="d8_left" value="">
+          <mxGeometry relative="1" x="0.0371" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="408" />
+              <mxPoint x="850" y="85" />
+              <mxPoint x="30" y="85" />
+              <mxPoint x="30" y="820" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_141_d8" connectable="0" parent="e_141_d8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Запрос на удаление сканов" vertex="1">
+          <mxGeometry relative="1" x="0.0371" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_d8_141" edge="1" parent="1" source="d8_left" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="p141" value="">
+          <mxGeometry relative="1" x="-0.0246" as="geometry">
+            <Array as="points">
+              <mxPoint x="15" y="840" />
+              <mxPoint x="15" y="40" />
+              <mxPoint x="875" y="40" />
+              <mxPoint x="875" y="430" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_d8_141" connectable="0" parent="e_d8_141" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Статус операции" vertex="1">
+          <mxGeometry relative="1" x="-0.0246" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_142_d8" edge="1" parent="1" source="p142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="ds8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="180" />
+              <mxPoint x="270" y="180" />
+              <mxPoint x="270" y="840" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_142_d8" connectable="0" parent="e_142_d8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Сканы страниц, номера страниц" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="220" y="-133" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_d8_142" edge="1" parent="1" source="d8_left" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;exitX=0.819;exitY=-0.014;exitDx=0;exitDy=0;exitPerimeter=0;" target="p142" value="">
+          <mxGeometry relative="1" x="-0.0337" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="750" />
+              <mxPoint x="60" y="750" />
+              <mxPoint x="60" y="130" />
+              <mxPoint x="710" y="130" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_d8_142" connectable="0" parent="e_d8_142" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Статус операции" vertex="1">
+          <mxGeometry relative="1" x="-0.0337" as="geometry">
+            <mxPoint x="250" y="-55" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_km_142" edge="1" parent="1" source="km" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="p142" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="195" y="285" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_km_142" connectable="0" parent="e_km_142" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Номера заменяемых или добавляемых&#xa;страниц, сканы страниц" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_142_km" edge="1" parent="1" source="p142" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="km" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="150" y="244" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_142_km" connectable="0" parent="e_142_km" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Статус операции" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_km_141" edge="1" parent="1" source="km" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="p141" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="215" y="465" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_km_141" connectable="0" parent="e_km_141" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Номера удаляемых глав" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_141_km" edge="1" parent="1" source="p141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="km" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="180" y="420" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_141_km" connectable="0" parent="e_141_km" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Статус операции" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_km_143" edge="1" parent="1" source="km" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;exitX=1;exitY=0.43;entryX=0;entryY=0.385;" target="p143" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_km_143" connectable="0" parent="e_km_143" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Номер главы,&#xa;пронумерованные сканы&#xa;страниц, количество страниц" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="-32" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_143_km" edge="1" parent="1" source="p143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;exitX=0;exitY=0.62;entryX=1;entryY=0.87;" target="km" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_143_km" connectable="0" parent="e_143_km" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Статус операции" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint y="14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_143_d8" edge="1" parent="1" source="p143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="ds8" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="750" />
+              <mxPoint x="480" y="750" />
+              <mxPoint x="480" y="825" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_143_d8" connectable="0" parent="e_143_d8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Сканы страниц, номера&#xa;страниц, id главы" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-80" y="-20" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_d8_143" edge="1" parent="1" source="ds8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="p143" value="">
+          <mxGeometry relative="1" x="0.0408" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="765" />
+              <mxPoint x="450" y="765" />
+              <mxPoint x="450" y="700" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_d8_143" connectable="0" parent="e_d8_143" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Статус операции" vertex="1">
+          <mxGeometry relative="1" x="0.0408" as="geometry">
+            <mxPoint x="-60" y="-14" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_143_d7" edge="1" parent="1" source="p143" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;exitX=0.35;exitY=1;entryX=0.086;entryY=0;" target="ds7" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_143_d7" connectable="0" parent="e_143_d7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="Новое количество&#xa;глав" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-45" y="25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_d7_143" edge="1" parent="1" source="ds7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;exitX=0.2;exitY=0;entryX=0.55;entryY=1;" target="p143" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl_d7_143" connectable="0" parent="e_d7_143" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;" value="статус операции" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="38" y="-15" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_141_d7" edge="1" parent="1" source="p141" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="ds7" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="535" />
+              <mxPoint x="880" y="535" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_141_d7" connectable="0" parent="e_141_d7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;rotation=270;" value="Новое количество&#xa;глав" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-20" y="39" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_d7_141" edge="1" parent="1" source="ds7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=block;endFill=1;strokeWidth=1.3;" target="p141" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="941" y="480" />
+            </Array>
+            <mxPoint as="sourcePoint" />
+            <mxPoint as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl_d7_141" connectable="0" parent="e_d7_141" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];labelBackgroundColor=none;fontSize=13;fontFamily=Arial;rotation=270;" value="статус операции" vertex="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-11" y="60" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
