@@ -1,0 +1,430 @@
+<mxfile host="Electron" agent="Mozilla/5.0">
+  <diagram id="erd-diagram" name="ERD">
+    <mxGraphModel dx="1422" dy="1250" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zakladka_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Закладка" vertex="1">
+          <mxGeometry height="28" width="240" x="65" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="bookmark_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="38" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="FK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="manga_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="66" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Тип закладки" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r4_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="FK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="zakladka_r4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="user_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="122" as="geometry" />
+        </mxCell>
+        <mxCell id="user_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Пользователь" vertex="1">
+          <mxGeometry height="28" width="240" x="65" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="user_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="218" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Отображаемое имя" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="246" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Логин" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="274" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r4_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="e-mail" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="302" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r5_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r5_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Пароль" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r6_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r6_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Фото профиля" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r7_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r7_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Роль пользователя" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="386" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r8_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r8_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Коллекции" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r9_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r9_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Возрастное ограничение" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="442" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r10_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r10_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Дата рождения" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r11_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r11_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Описание профиля" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="498" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r12_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="user_r12_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Статус" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="526" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Комментарий" vertex="1">
+          <mxGeometry height="28" width="240" x="65" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="comment_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="728" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="756" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Текст комментария" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="756" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Дата написания" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="784" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r4_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="FK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="812" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="manga_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="812" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r5_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="FK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="comment_r5_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="user_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="page_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Страница" vertex="1">
+          <mxGeometry height="28" width="240" x="65" y="920" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="948" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="page_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="948" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="976" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Номер страницы" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="976" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Скан страницы" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="1004" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r4_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="FK" vertex="1">
+          <mxGeometry height="28" width="36" x="65" y="1032" as="geometry" />
+        </mxCell>
+        <mxCell id="page_r4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="chapter_id" vertex="1">
+          <mxGeometry height="28" width="204" x="101" y="1032" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Глава" vertex="1">
+          <mxGeometry height="28" width="240" x="330" y="1050" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="330" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="chapter_id" vertex="1">
+          <mxGeometry height="28" width="204" x="366" y="1078" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="330" y="1106" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Номер главы" vertex="1">
+          <mxGeometry height="28" width="204" x="366" y="1106" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="330" y="1134" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Название главы" vertex="1">
+          <mxGeometry height="28" width="204" x="366" y="1134" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r4_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="330" y="1162" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Дата публикации" vertex="1">
+          <mxGeometry height="28" width="204" x="366" y="1162" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r5_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="FK" vertex="1">
+          <mxGeometry height="28" width="36" x="330" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="chapter_r5_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="manga_id" vertex="1">
+          <mxGeometry height="28" width="204" x="366" y="1190" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Манга" vertex="1">
+          <mxGeometry height="28" width="240" x="510" y="405" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="manga_id" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Название тайтла" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="461" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Описание тайтла" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="489" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r4_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="517" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Обложка" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="517" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r5_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r5_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Возрастной рейтинг" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="545" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r6_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r6_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Страна происхождения" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="573" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r7_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="601" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r7_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Статус выпуска" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="601" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r8_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="629" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r8_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Статус перевода" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="629" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r9_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="657" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r9_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Дата начала выпуска" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="657" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r10_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_r10_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Дата добавления на сайт" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="685" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_author_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Манга_Автор" vertex="1">
+          <mxGeometry height="28" width="240" x="650" y="195" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_author_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="650" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_author_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="manga_id" vertex="1">
+          <mxGeometry height="28" width="204" x="686" y="223" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_author_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="650" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_author_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="author_id" vertex="1">
+          <mxGeometry height="28" width="204" x="686" y="251" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_author_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="650" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_author_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Роль автора" vertex="1">
+          <mxGeometry height="28" width="204" x="686" y="279" as="geometry" />
+        </mxCell>
+        <mxCell id="author_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Автор" vertex="1">
+          <mxGeometry height="28" width="240" x="785" y="385" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="785" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="author_id" vertex="1">
+          <mxGeometry height="28" width="204" x="821" y="413" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="785" y="441" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Имя автора" vertex="1">
+          <mxGeometry height="28" width="204" x="821" y="441" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="785" y="469" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Псевдоним" vertex="1">
+          <mxGeometry height="28" width="204" x="821" y="469" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r4_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="785" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r4_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Дата рождения" vertex="1">
+          <mxGeometry height="28" width="204" x="821" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r5_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="785" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="author_r5_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Страна происхождения" vertex="1">
+          <mxGeometry height="28" width="204" x="821" y="525" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_genre_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Манга_Жанр" vertex="1">
+          <mxGeometry height="28" width="240" x="510" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_genre_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_genre_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="genre_id" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_genre_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="510" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="manga_genre_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="manga_id" vertex="1">
+          <mxGeometry height="28" width="204" x="546" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="genre_h" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="Жанр" vertex="1">
+          <mxGeometry height="28" width="240" x="805" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="genre_r1_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="PK" vertex="1">
+          <mxGeometry height="28" width="36" x="805" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="genre_r1_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="genre_id" vertex="1">
+          <mxGeometry height="28" width="204" x="841" y="868" as="geometry" />
+        </mxCell>
+        <mxCell id="genre_r2_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="805" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="genre_r2_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Наименование" vertex="1">
+          <mxGeometry height="28" width="204" x="841" y="896" as="geometry" />
+        </mxCell>
+        <mxCell id="genre_r3_l" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="28" width="36" x="805" y="924" as="geometry" />
+        </mxCell>
+        <mxCell id="genre_r3_r" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Times New Roman;fontSize=13;align=left;verticalAlign=middle;spacingLeft=5;" value="Описание" vertex="1">
+          <mxGeometry height="28" width="204" x="841" y="924" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_zakladka_manga" edge="1" parent="1" source="zakladka_r2_r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="manga_r1_l">
+          <mxGeometry relative="1" x="0.0804" as="geometry">
+            <Array as="points">
+              <mxPoint x="440" y="80" />
+              <mxPoint x="440" y="447" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_zakladka_user" edge="1" parent="1" source="zakladka_r4_l" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="user_r5_l">
+          <mxGeometry relative="1" x="0.227" as="geometry">
+            <Array as="points">
+              <mxPoint x="28" y="136" />
+              <mxPoint x="28" y="344" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_user_comment" edge="1" parent="1" source="user_r7_l" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;startFill=0;startSize=8;endArrow=ERmany;endFill=0;endSize=8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="comment_r5_l">
+          <mxGeometry relative="1" x="-0.1742" as="geometry">
+            <Array as="points">
+              <mxPoint x="28" y="400" />
+              <mxPoint x="28" y="854" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_comment_manga" edge="1" parent="1" source="comment_r4_r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="manga_r3_l">
+          <mxGeometry relative="1" x="0.0795" as="geometry">
+            <Array as="points">
+              <mxPoint x="415" y="826" />
+              <mxPoint x="415" y="503" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_chapter_manga" edge="1" parent="1" source="chapter_r5_r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="manga_r7_l">
+          <mxGeometry relative="1" x="0.2083" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="1204" />
+              <mxPoint x="640" y="990" />
+              <mxPoint x="470" y="990" />
+              <mxPoint x="470" y="615" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_page_chapter" edge="1" parent="1" source="page_r4_l" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;" target="chapter_r4_l">
+          <mxGeometry relative="1" x="0.0894" as="geometry">
+            <Array as="points">
+              <mxPoint x="22" y="1046" />
+              <mxPoint x="22" y="1176" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_manga_author_manga" edge="1" parent="1" source="manga_author_r1_l" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.35;entryY=0;entryDx=0;entryDy=0;" target="manga_h">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="594" y="237" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_manga_author_author" edge="1" parent="1" source="manga_author_r2_r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.4;entryY=0;entryDx=0;entryDy=0;" target="author_h">
+          <mxGeometry relative="1" x="0.0053" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="265" />
+              <mxPoint x="920" y="350" />
+              <mxPoint x="881" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_manga_manga_genre" edge="1" parent="1" source="manga_r10_r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmandOne;startFill=0;startSize=8;endArrow=ERmany;endFill=0;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="manga_genre_h">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_manga_genre_genre" edge="1" parent="1" source="manga_genre_r1_r" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;strokeWidth=1;startArrow=ERmany;startFill=0;startSize=8;endArrow=ERmandOne;endFill=0;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="genre_r1_l">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
